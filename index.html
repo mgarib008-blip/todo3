@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="مكتب المهندس عبدالرحمن أحمد دوبي للهندسة المعمارية - تصاميم معمارية احترافية وخدمات هندسية متكاملة بأعلى جودة في مكة المكرمة" />
+  <title>مكتب المهندس عبدالرحمن أحمد دوبي للهندسة المعمارية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+
+  <!-- ========== NAVIGATION ========== -->
+  <header id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo">مكتب دوبي للهندسة</a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" onclick="closeMenu()">الرئيسية</a>
+        <a href="#about" onclick="closeMenu()">عن المكتب</a>
+        <a href="#services" onclick="closeMenu()">الخدمات</a>
+        <a href="#reviews" onclick="closeMenu()">آراء العملاء</a>
+        <a href="#why-us" onclick="closeMenu()">لماذا نحن</a>
+        <a href="#contact" class="btn btn-gold" onclick="closeMenu()">تواصل معنا</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero-grid"></div>
+    <div class="container hero-content reveal">
+      <h1 class="hero-title">مكتب المهندس عبدالرحمن أحمد دوبي للهندسة المعمارية</h1>
+      <p class="hero-sub">تصاميم معمارية احترافية وخدمات هندسية متكاملة بأعلى جودة لمستقبل مبني على أسس متينة.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-gold btn-lg">تواصل معنا الآن</a>
+        <a href="#services" class="btn btn-outline btn-lg">اكتشف خدماتنا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section bg-card">
+    <div class="container text-center reveal">
+      <h2 class="section-title">عن المكتب</h2>
+      <div class="divider"></div>
+      <p class="about-text">
+        نحن نؤمن بأن العمارة هي لغة العصر، لذا نضع كل خبراتنا واحترافيتنا لتلبية احتياجات عملائنا بأعلى المعايير. من الفهم العميق لمتطلباتكم إلى التسليم السلس، نضمن لكم تجربة فريدة ترتكز على الثقة والجودة والابتكار.
+      </p>
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <div class="stat-number" dir="ltr">+10</div>
+          <div class="stat-label">سنوات خبرة</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" dir="ltr">+200</div>
+          <div class="stat-label">مشروع منجز</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" dir="ltr">100%</div>
+          <div class="stat-label">رضا العملاء</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="section bg-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">خدماتنا</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+          </div>
+          <h3>التصميم المعماري</h3>
+          <p>تصاميم فريدة وعصرية تلبي تطلعاتك وتناسب بيئتك</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+          </div>
+          <h3>استخراج تصاريح البناء</h3>
+          <p>سرعة ودقة في استخراج التراخيص والموافقات الرسمية</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+          </div>
+          <h3>توثيق الأراضي (صك)</h3>
+          <p>خدمات شاملة لتوثيق الأراضي وإصدار الصكوك</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a6 6 0 0 1 6-6h0"/><path d="M14 6h0a6 6 0 0 1 6 6v3"/></svg>
+          </div>
+          <h3>الإشراف الهندسي</h3>
+          <p>إشراف ميداني متكامل لضمان جودة التنفيذ</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4"/><path d="M3 12l9-4 9 4"/><path d="M3 17l9-4 9 4"/></svg>
+          </div>
+          <h3>أعمال المساحة</h3>
+          <p>أعمال مساحية دقيقة بأحدث الأجهزة والتقنيات</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3>الاستشارات الهندسية الكاملة</h3>
+          <p>استشارات موثوقة في جميع مراحل البناء</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section id="reviews" class="section bg-card">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">آراء عملائنا</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="carousel-wrapper reveal">
+        <div class="carousel" id="carousel">
+          <div class="carousel-track" id="carousel-track">
+
+            <div class="review-card">
+              <div class="stars" dir="ltr">★★★★★</div>
+              <p class="review-text">"تعامل راقي ومحترف جداً، ينفذ طلبك ببساطة دون تعقيد. أنصح به بشدة"</p>
+              <p class="review-author">— محمد العمري، مكة المكرمة</p>
+            </div>
+
+            <div class="review-card">
+              <div class="stars" dir="ltr">★★★★★</div>
+              <p class="review-text">"سرعة الإنجاز كانت مفاجأة. المشروع اكتمل قبل الموعد المحدد بأسلوب احترافي"</p>
+              <p class="review-author">— سعد الغامدي، جدة</p>
+            </div>
+
+            <div class="review-card">
+              <div class="stars" dir="ltr">★★★★★</div>
+              <p class="review-text">"أسعار مناسبة وجودة عالية. لم أتوقع هذا المستوى بهذا السعر"</p>
+              <p class="review-author">— خالد السهلي، الطائف</p>
+            </div>
+
+            <div class="review-card">
+              <div class="stars" dir="ltr">★★★★★</div>
+              <p class="review-text">"فريق محترف يفهم احتياجاتك ويترجمها إلى تصميم رائع. شكراً جزيلاً"</p>
+              <p class="review-author">— فهد المطيري، مكة المكرمة</p>
+            </div>
+
+            <div class="review-card">
+              <div class="stars" dir="ltr">★★★★★</div>
+              <p class="review-text">"يفهم طلبك وينفذه ببساطة بدون إزعاج أو تعقيد. تجربة ممتازة"</p>
+              <p class="review-author">— عبدالله القرشي، مكة المكرمة</p>
+            </div>
+
+            <div class="review-card">
+              <div class="stars" dir="ltr">★★★★★</div>
+              <p class="review-text">"خدمة ممتازة ودقة في التنفيذ. المكتب يستحق كل ثقة"</p>
+              <p class="review-author">— أحمد الزهراني، مكة المكرمة</p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="btn-prev" aria-label="السابق">&#8250;</button>
+          <div class="carousel-dots" id="carousel-dots"></div>
+          <button class="carousel-btn" id="btn-next" aria-label="التالي">&#8249;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section id="why-us" class="section bg-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">لماذا تختارنا؟</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="benefits-grid">
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <span>فريق محترف ومتخصص</span>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <span>سرعة الإنجاز والالتزام بالمواعيد</span>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <span>أسعار تنافسية ومناسبة</span>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <span>تصاميم عالية الجودة ومبتكرة</span>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <span>تعامل راقٍ واحترافي</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section bg-card">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">تواصل معنا</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h3>العنوان</h3>
+              <p>حي الخضراء، مكة المكرمة،<br/>المملكة العربية السعودية</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.6 4.38a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h3>رقم الجوال</h3>
+              <a href="tel:0507438366" class="phone-link" dir="ltr">0507438366</a>
+            </div>
+          </div>
+
+          <div class="contact-btns">
+            <a href="tel:0507438366" class="btn btn-gold btn-lg btn-full">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.6 4.38a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              اتصل بنا الآن
+            </a>
+            <a href="https://wa.me/966507438366" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg btn-full">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              تواصل عبر واتساب
+            </a>
+          </div>
+
+        </div>
+
+        <div class="map-container reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118861.64214227181!2d39.95759714856012!3d21.411624021389785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c204b868a2bfab%3A0xb304c45b736b7da1!2z2K3ZiiDYp9mE2K7Yttix2KfYodesINmF2YPYqSDYp9mE2YXZg9ix2YXYqQ!5e0!3m2!1sar!2ssa!4v1700000000000!5m2!1sar!2ssa"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="موقع مكتب دوبي للهندسة المعمارية"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL CTA ========== -->
+  <section class="cta-section">
+    <div class="container text-center reveal">
+      <h2 class="cta-title">ابدأ مشروعك اليوم معنا</h2>
+      <p class="cta-sub">لا تتردد — تواصل معنا الآن واحصل على استشارة مجانية لمشروعك</p>
+      <div class="cta-btns">
+        <a href="tel:0507438366" class="btn btn-gold btn-lg">اتصل الآن</a>
+        <a href="https://wa.me/966507438366" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-logo">مكتب دوبي للهندسة</h3>
+          <p class="footer-desc">تصاميم معمارية احترافية وخدمات هندسية متكاملة بأعلى جودة.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#about">عن المكتب</a></li>
+            <li><a href="#services">الخدمات</a></li>
+            <li><a href="#reviews">آراء العملاء</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">معلومات التواصل</h4>
+          <ul class="footer-info">
+            <li>حي الخضراء، مكة المكرمة</li>
+            <li dir="ltr" style="text-align:right">0507438366</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة &copy; 2025 — مكتب المهندس عبدالرحمن أحمد دوبي للهندسة المعمارية</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING WHATSAPP ========== -->
+  <a href="https://wa.me/966507438366" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="واتساب">
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
